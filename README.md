@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:246beb,100:6a5cff&height=220&section=header&text=Youssef%20Tarek&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Mechatronics%20%7C%20Embedded%20Systems&descAlignY=62&descSize=18" alt="Youssef Tarek" />
 
-# Youssef Tarek
+
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=900&color=246BEB&center=true&vCenter=true&width=820&lines=Mechatronics+Engineer+%7C+Embedded+Systems;Robotics+%E2%80%A2+Industrial+Automation+%E2%80%A2+CAD;C+%2F+C%2B%2B+%2B+Arduino+%2B+ESP32+%2B+SolidWorks;Hardware-Software+Prototyping+%26+Testing" />
