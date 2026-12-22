@@ -9,8 +9,8 @@
 </p>
 
 <p>
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-YOUR_EMAIL@gmail.com-246beb?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Youssef%20Tarek-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:youssefabouelnaga14@gmail.com"><img src="https://img.shields.io/badge/Email-youssefabouelnaga14@gmail.com-246beb?style=flat-square&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/youssef-abouelnaga/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Youssef%20Tarek-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=Youssef-Tarek-Abouelnaga&label=Profile%20views&style=flat-square&color=246beb" />
 </p>
 
